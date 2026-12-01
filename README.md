@@ -1,3 +1,4 @@
+HEAD 
 # 🏦 Bank Management System
 
 Bank Management System is a Java desktop application that simulates an ATM and basic banking workflow. New customers register through a three-page form (personal details, additional details, account type and services such as ATM card, internet banking and cheque book), after which the system generates a card number and PIN. Customers can then log in and perform deposits, withdrawals, fast cash, balance enquiries, PIN changes and view a mini statement. The GUI is built with Java Swing, and all data is stored in a MySQL database through JDBC.
@@ -155,3 +156,7 @@ The file `bank_management_system.sql` creates these tables:
 
 ## 📄 License
 This project is open-source and available for educational purposes.
+
+# Banking-Management-Application-
+Account Management System is a console-based Java app that simulates basic banking: create accounts, deposit, withdraw, transfer funds and view account details. It demonstrates classes, encapsulation, collections and exception handling, runs on Java 8+ with no external libraries, and ships as an executable JAR.
+ d85d1c6a54fcbcf9c69013602112ccaf5c9afaad
